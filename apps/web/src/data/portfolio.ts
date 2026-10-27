@@ -1,9 +1,10 @@
 export const portfolio = {
   name: "Luu Van Loi",
-  title: "Senior Full-Stack Engineer · Java / Spring Boot · React · Kubernetes · AI-assisted engineering. Open to remote roles.",
+  title: "Senior Full-Stack & DevOps Engineer · Java / Spring Boot · React · Kubernetes · AI-assisted engineering. Open to remote roles.",
   location: "Da Nang, Vietnam",
   email: "luuvanloi@duck.com",
   links: [
+    { label: "Resume", url: "https://github.com/lvluu/resume/blob/main/Loi_Van_Luu_CV.pdf" },
     { label: "GitHub", url: "https://github.com/lvluu" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/luuvanloi/" },
     { label: "Email", url: "mailto:luuvanloi@duck.com" },
@@ -83,6 +84,12 @@ export const portfolio = {
         "Horizontally scalable webhook delivery with per-tenant fair scheduling, retries, HMAC-SHA256 signing and a circuit breaker.",
       tech: ["Go", "PostgreSQL"],
       url: "https://github.com/lvluu/webhook-notifier",
+    },
+    {
+      name: "bitbucket-dc-mcp",
+      description: "MCP server that lets AI agents read, review and work on Bitbucket Data Center pull requests.",
+      tech: ["TypeScript", "MCP"],
+      url: "https://github.com/lvluu/bitbucket-dc-mcp",
     },
     {
       name: "git-ctx",
