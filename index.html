@@ -1,22 +1,131 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
-    />
-    <title>Luu Van Loi — Senior Full-Stack Engineer</title>
-    <meta name="description" content="Senior Full-Stack Engineer. Java / Spring Boot, React, Kubernetes, AI-assisted engineering. Da Nang, Vietnam." />
-    <script type="module" crossorigin src="/assets/index-8VO6rnTj.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-AjM6v6PJ.css">
-  </head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luu Van Loi · Full-stack & DevOps Engineer</title>
+<meta name="description" content="Luu Van Loi, full-stack and DevOps engineer in Da Nang, Vietnam. Java, Spring Boot, React, Kubernetes. Open to remote roles.">
+<meta property="og:title" content="Luu Van Loi · Full-stack & DevOps Engineer">
+<meta property="og:description" content="Full-stack and DevOps engineer in Da Nang, Vietnam. Open to remote roles.">
+<meta property="og:url" content="https://lvluu.is-a.dev/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    --bg: #fbfbfa; --ink: #1c1c1a; --muted: #6b6b66; --line: #e6e5e1; --accent: #2f5d50;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --ink: #ecebe7; --muted: #9a9993; --line: #2a2a28; --accent: #8fc1ae; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 4.5rem 1.25rem 3rem; }
+  a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); text-decoration-color: currentColor; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  h1 { font-size: 1.75rem; line-height: 1.2; letter-spacing: -0.02em; margin: 0; font-weight: 650; }
+  .role { margin: .35rem 0 0; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin: 1.25rem 0 0; padding: 0; list-style: none; font-size: .95rem; }
+  .status { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.5rem; font-size: .875rem; color: var(--muted); }
+  .status::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: var(--accent); }
+  section { margin-top: 3.5rem; }
+  h2 { font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 1.25rem; }
+  p { margin: 0 0 1rem; }
+  ul.rows { list-style: none; margin: 0; padding: 0; }
+  ul.rows li { padding: .9rem 0; border-top: 1px solid var(--line); }
+  ul.rows li:last-child { border-bottom: 1px solid var(--line); }
+  .row-head { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
+  .row-head strong { font-weight: 600; }
+  .meta { color: var(--muted); font-size: .875rem; white-space: nowrap; }
+  .row-body { color: var(--muted); margin: .2rem 0 0; font-size: .95rem; }
+  dl { display: grid; grid-template-columns: 9rem 1fr; gap: .6rem 1.5rem; margin: 0; font-size: .95rem; }
+  dt { color: var(--muted); }
+  dd { margin: 0; }
+  footer { margin-top: 4rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: .85rem; color: var(--muted); display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  @media (max-width: 540px) {
+    main { padding-top: 3rem; }
+    dl { grid-template-columns: 1fr; gap: .15rem; }
+    dd { margin-bottom: .6rem; }
+    .row-head { flex-direction: column; gap: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Luu Van Loi</h1>
+    <p class="role">Full-stack &amp; DevOps Engineer · Da Nang, Vietnam</p>
+    <ul class="links">
+      <li><a href="mailto:luuvanloi@duck.com">luuvanloi@duck.com</a></li>
+      <li><a href="https://github.com/lvluu">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/luuvanloi/">LinkedIn</a></li>
+    </ul>
+    <p class="status">Open to remote roles</p>
+  </header>
 
-  <body>
-    <div id="app"></div>
-  </body>
+  <section aria-labelledby="about">
+    <h2 id="about">About</h2>
+    <p>I build the app and the platform it runs on: data model, Spring Boot service, React screen, the Helm chart it ships in, and the CI check that keeps it from breaking next month.</p>
+    <p>I work with AI agents every day and make them prove their work: tests, CI gates, and a browser agent that checks each pull request in the running app.</p>
+  </section>
+
+  <section aria-labelledby="work">
+    <h2 id="work">Selected work</h2>
+    <ul class="rows">
+      <li>
+      </li>
+      <li>
+        <p class="row-body">Self-service setup for new apps: repository, pipeline and environments. Cut onboarding from days to about 10 minutes.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Side projects</h2>
+    <ul class="rows">
+      <li>
+        <div class="row-head"><a href="https://github.com/lvluu/bitbucket-dc-mcp"><strong>bitbucket-dc-mcp</strong></a><span class="meta">TypeScript · MCP</span></div>
+        <p class="row-body">MCP server so AI agents can read, review and work on Bitbucket Data Center pull requests.</p>
+      </li>
+      <li>
+        <div class="row-head"><a href="https://github.com/lvluu/webhook-notifier"><strong>webhook-notifier</strong></a><span class="meta">Go · PostgreSQL</span></div>
+        <p class="row-body">Webhook delivery with per-tenant fair scheduling, retries, HMAC signing and a circuit breaker.</p>
+      </li>
+      <li>
+        <div class="row-head"><a href="https://panda-english.space/"><strong>PandaEnglish</strong></a><span class="meta">Cloudflare Workers</span></div>
+        <p class="row-body">IELTS practice with AI feedback on all four skills. Team project; I own the API.</p>
+      </li>
+      <li>
+        <div class="row-head"><a href="https://smarter.chickeninkitchen.workers.dev/"><strong>Smarter</strong></a><span class="meta">React · D1</span></div>
+        <p class="row-body">A knowledge feed built on spaced repetition instead of doomscrolling.</p>
+      </li>
+      <li>
+        <div class="row-head"><a href="https://primavista.chickeninkitchen.workers.dev/"><strong>Primavista</strong></a><span class="meta">Local-first</span></div>
+        <p class="row-body">Sight-reading practice for piano. Import a score, read it with aids, follow a daily plan.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Skills</h2>
+    <dl>
+      <dt>Languages</dt><dd>Java, TypeScript, Go, Python, SQL</dd>
+      <dt>Backend</dt><dd>Spring Boot, Node.js, Hono, PostgreSQL, Redis, Keycloak</dd>
+      <dt>Frontend</dt><dd>React, Vite, Playwright, Vitest</dd>
+      <dt>Platform</dt><dd>Kubernetes, Helm, AWS, Terraform, Jenkins, GitHub Actions, Grafana</dd>
+      <dt>Certifications</dt><dd>AWS Solutions Architect Associate, CKA, LFCS</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <span>© 2026 Luu Van Loi</span>
+    <a href="mailto:luuvanloi@duck.com">Get in touch</a>
+  </footer>
+</main>
+</body>
 </html>
